@@ -103,8 +103,8 @@ private fun OrderRequestScreen() {
                 )
                 Button(
                     onClick = {
-                        val message = "Xaliq Usta üçün sifariş sorğusu\\n" +
-                            "Ad: $name\\nTelefon: $phone\\nİş: $workDescription"
+                        val message = "Xaliq Usta üçün sifariş sorğusu\n" +
+                            "Ad: $name\nTelefon: $phone\nİş: $workDescription"
                         val sendIntent = Intent(Intent.ACTION_SEND).apply {
                             type = "text/plain"
                             putExtra(Intent.EXTRA_SUBJECT, "Xaliq Usta sifariş sorğusu")
