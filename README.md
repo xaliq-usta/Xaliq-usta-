@@ -11,4 +11,4 @@ Xaliq Usta üçün sadə sifariş sorğusu forması: müştəri adını, telefon
 1. Android Studio-da bu repozitoriyanı açın.
 2. Gradle sync tamamlandıqdan sonra `app` konfiqurasiyasını işə salın.
 
-Layihəni qurmak üçün Gradle 8.10.2 və JDK 17 istifadə olunur. Tətbiq SDK 24 və daha yuxarı Android versiyalarını hədəfləyir.
+Layihəni qurmaq üçün Gradle 8.10.2 və JDK 17 istifadə olunur. Tətbiq SDK 24 və daha yuxarı Android versiyalarını hədəfləyir.
